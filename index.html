@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Igor Savchuk — Founder / Entrepreneur</title>
+    <meta
+      name="description"
+      content="Igor Savchuk, founder and entrepreneur. Building ventures across technology and finance."
+    />
+    <meta name="theme-color" content="#08090a" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%2308090a'/%3E%3Ccircle cx='50' cy='50' r='17' fill='%23cbbda4'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="preload"
+      as="image"
+      href="./assets/images/photo.png"
+      fetchpriority="high"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="site-header__inner">
+        <nav class="nav" aria-label="Primary">
+          <a href="#/medallion-citadel" data-nav="medallion-citadel"
+            >MEDALLION CITADEL</a
+          >
+          <a href="#/" data-nav="home">Igor Savchuk</a>
+          <a href="#/observers-chamber" data-nav="observers-chamber"
+            >OBSERVER&#39;S CHAMBER</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <section class="page is-active" id="home" aria-labelledby="home-title">
+        <h1 class="visually-hidden" id="home-title">
+          Igor Savchuk — Founder / Entrepreneur
+        </h1>
+
+        <div class="hero">
+          <figure class="portrait">
+            <div class="portrait__frame">
+              <img
+                src="./assets/images/photo.png"
+                alt="Portrait of Igor Savchuk"
+                width="1266"
+                height="1266"
+                fetchpriority="high"
+              />
+            </div>
+            <figcaption>Igor Savchuk, Founder / Thinker</figcaption>
+          </figure>
+
+          <div class="intro">
+            <p class="intro__text">
+              <span class="intro__dash" aria-hidden="true">&mdash;&nbsp;</span>I
+              build ventures across technology and finance, though I always
+              remain <em>domain-agnostic</em>.
+              <span class="intro__close">Share ideas and live.</span>
+            </p>
+
+            <nav class="links" aria-label="Elsewhere">
+              <a
+                class="link"
+                href="https://linkedin.com/in/TheIgorSavchuk"
+                target="_blank"
+                rel="me noopener noreferrer"
+              >
+                <span class="link__label">LinkedIn</span>
+                <span class="link__value">linkedin.com/in/TheIgorSavchuk</span>
+                <span class="link__arrow" aria-hidden="true">&#8599;</span>
+              </a>
+              <a
+                class="link"
+                href="https://tiktok.com/@TheIgorSavchuk"
+                target="_blank"
+                rel="me noopener noreferrer"
+              >
+                <span class="link__label">TikTok</span>
+                <span class="link__value">tiktok.com/@TheIgorSavchuk</span>
+                <span class="link__arrow" aria-hidden="true">&#8599;</span>
+              </a>
+              <a
+                class="link"
+                href="https://github.com/TheIgorSavchuk"
+                target="_blank"
+                rel="me noopener noreferrer"
+              >
+                <span class="link__label">GitHub</span>
+                <span class="link__value">github.com/TheIgorSavchuk</span>
+                <span class="link__arrow" aria-hidden="true">&#8599;</span>
+              </a>
+              <a class="link" href="mailto:contact.dicuss053@passinbox.com">
+                <span class="link__label">Gmail</span>
+                <span class="link__value">contact.dicuss053@passinbox.com</span>
+                <span class="link__arrow" aria-hidden="true">&#8594;</span>
+              </a>
+            </nav>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="page page--external"
+        id="medallion-citadel"
+        aria-labelledby="medallion-title"
+        hidden
+      >
+        <p class="eyebrow">Venture</p>
+        <h2 id="medallion-title">Medallion Citadel</h2>
+        <p class="external__tagline">"Premium Talent for Premium Businesses"</p>
+        <a
+          class="external__link"
+          href="https://medallioncitadel.com"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          medallioncitadel.com
+          <span aria-hidden="true">&#8599;</span>
+        </a>
+      </section>
+
+      <section
+        class="page page--external"
+        id="observers-chamber"
+        aria-labelledby="chamber-title"
+        hidden
+      >
+        <p class="eyebrow">Thought Archive</p>
+        <h2 id="chamber-title">Observer&#39;s Chamber</h2>
+        <a
+          class="external__link"
+          href="https://theigorsavchuk.github.io/observerschamber"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          theigorsavchuk.github.io/observerschamber
+          <span aria-hidden="true">&#8599;</span>
+        </a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <p>
+          &copy; <span id="year">2026</span> Igor Savchuk. All rights reserved.
+        </p>
+      </div>
+    </footer>
+
+    <script>
+      (() => {
+        const routes = {
+          "": "home",
+          home: "home",
+          "medallion-citadel": "medallion-citadel",
+          "observers-chamber": "observers-chamber",
+        };
+
+        const titles = {
+          home: "Igor Savchuk — Founder / Entrepreneur",
+          "medallion-citadel": "Medallion Citadel — Igor Savchuk",
+          "observers-chamber": "Observer's Chamber — Igor Savchuk",
+        };
+
+        const pages = Array.from(document.querySelectorAll(".page"));
+        const navLinks = Array.from(
+          document.querySelectorAll(".nav [data-nav]"),
+        );
+        const main = document.getElementById("main");
+
+        const routeFromHash = () => {
+          const raw = location.hash.replace(/^#\/?/, "").replace(/\/+$/, "");
+          return routes[raw] || "home";
+        };
+
+        const render = (focus = false) => {
+          const id = routeFromHash();
+
+          pages.forEach((page) => {
+            const active = page.id === id;
+            page.hidden = !active;
+            page.classList.toggle("is-active", active);
+          });
+
+          navLinks.forEach((link) => {
+            if (link.dataset.nav === id) {
+              link.setAttribute("aria-current", "page");
+            } else {
+              link.removeAttribute("aria-current");
+            }
+          });
+
+          document.title = titles[id];
+          document.body.dataset.page = id;
+
+          if (focus) {
+            window.scrollTo({ top: 0, left: 0, behavior: "auto" });
+            main.focus({ preventScroll: true });
+          }
+        };
+
+        document.getElementById("year").textContent = new Date().getFullYear();
+
+        window.addEventListener("hashchange", () => render(true));
+        render();
+      })();
+    </script>
+  </body>
+</html>
