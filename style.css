@@ -14,13 +14,16 @@
   --accent: #cbbda4;
   --gold: #d8b46a;
 
-  --font-display: "Instrument Serif", "Iowan Old Style", "Palatino Linotype",
-    Palatino, Georgia, serif;
-  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
-    Helvetica, Arial, sans-serif;
+  --font-display:
+    "Instrument Serif", "Iowan Old Style", "Palatino Linotype", Palatino,
+    Georgia, serif;
+  --font-sans:
+    "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+    Arial, sans-serif;
 
   --gutter: clamp(1.25rem, 5vw, 5rem);
   --max-width: 1180px;
+  --portrait-size: 200px;
 
   --ease: cubic-bezier(0.22, 0.7, 0.25, 1);
 }
@@ -45,8 +48,16 @@ body {
   flex-direction: column;
   overflow-x: hidden;
   background:
-    radial-gradient(900px 620px at 82% -12%, rgba(203, 189, 164, 0.08), transparent 62%),
-    radial-gradient(760px 540px at -5% 108%, rgba(120, 142, 160, 0.055), transparent 60%),
+    radial-gradient(
+      900px 620px at 82% -12%,
+      rgba(203, 189, 164, 0.08),
+      transparent 62%
+    ),
+    radial-gradient(
+      760px 540px at -5% 108%,
+      rgba(120, 142, 160, 0.055),
+      transparent 60%
+    ),
     var(--bg);
   color: var(--text);
   font-family: var(--font-sans);
@@ -159,9 +170,26 @@ main:focus {
 }
 
 .nav {
+  display: grid;
+  grid-template-columns: var(--portrait-size) minmax(0, 1fr) var(
+      --portrait-size
+    );
+  align-items: center;
+  width: 100%;
+  max-width: 900px;
+  margin-inline: auto;
+}
+
+.nav a[data-nav="home"] {
+  justify-self: center;
+  white-space: nowrap;
+}
+
+.nav__links {
+  grid-column: 2;
+  justify-self: center;
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
   justify-content: center;
   gap: 0.35rem clamp(0.9rem, 2vw, 1.9rem);
 }
@@ -239,7 +267,7 @@ main {
 
 .hero {
   display: grid;
-  grid-template-columns: minmax(0, 200px) minmax(0, 1fr);
+  grid-template-columns: minmax(0, var(--portrait-size)) minmax(0, 1fr);
   align-items: center;
   align-content: center;
   width: 100%;
@@ -252,7 +280,7 @@ main {
 
 .portrait {
   width: 100%;
-  max-width: 200px;
+  max-width: var(--portrait-size);
   align-self: start;
 }
 
@@ -317,24 +345,20 @@ main {
   max-width: 32ch;
   font-family: var(--font-display);
   font-size: clamp(1.55rem, 2.9vw, 2.4rem);
-  font-style: italic;
+  font-style: bold;
   font-weight: 400;
   line-height: 1.3;
   letter-spacing: -0.012em;
   text-wrap: pretty;
 }
 
-.intro__text em {
+.intro__text .domain {
   color: var(--accent);
   font-style: italic;
 }
 
 .intro__dash {
   color: var(--accent);
-}
-
-.intro__close {
-  color: var(--text);
 }
 
 /* Social links */
@@ -377,7 +401,9 @@ main {
   font-size: 0.85rem;
   opacity: 0.35;
   transform: translate(-3px, 3px);
-  transition: opacity 0.3s var(--ease), transform 0.3s var(--ease);
+  transition:
+    opacity 0.3s var(--ease),
+    transform 0.3s var(--ease);
 }
 
 .link:hover {
@@ -458,7 +484,9 @@ main {
   letter-spacing: 0.18em;
   text-transform: uppercase;
   overflow-wrap: anywhere;
-  transition: color 0.3s var(--ease), border-color 0.3s var(--ease);
+  transition:
+    color 0.3s var(--ease),
+    border-color 0.3s var(--ease);
 }
 
 .external__link span {
@@ -505,8 +533,22 @@ main {
   }
 
   .portrait {
-    max-width: 200px;
+    max-width: var(--portrait-size);
     margin-inline: auto;
+  }
+
+  .nav {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.4rem;
+  }
+
+  .nav__links {
+    width: 100%;
+    justify-content: center;
+    gap: 0.4rem 1.15rem;
   }
 
   .intro__text {
@@ -521,11 +563,6 @@ main {
 @media (max-width: 700px) {
   .site-header__inner {
     padding-block: 1rem;
-  }
-
-  .nav {
-    width: 100%;
-    gap: 0.4rem 1.15rem;
   }
 
   .nav a {
@@ -574,7 +611,7 @@ main {
 }
 
 @media (max-width: 380px) {
-  .nav {
+  .nav__links {
     gap: 0.4rem 0.85rem;
   }
 
